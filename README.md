@@ -24,15 +24,19 @@ This project aims to develop a simple system to manage student records, organize
 ## Technology Stack
 
 ** Frontend **
+
 HTML, CSS, JavaScript
 
 ** Backend **
+
 node.js
 
 ** Database **
+
 MySQL
 
 ** Deployment **
+
 vercel
 
 # Project Objectives
