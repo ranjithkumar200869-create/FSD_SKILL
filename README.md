@@ -1,51 +1,51 @@
-Student Course Management and Learning Progress Tracking System
-Project Overview
+# Student Course Management and Learning Progress Tracking System
+# Project Overview
 The Student Course Management and Learning Progress Tracking System is a web-based application designed to manage student details, courses, and learning activities. It helps students and teachers monitor course information and track students' learning progress easily.
 
-Problem Statement
+# Problem Statement
 
 Managing student information, course details, and learning progress manually is difficult and time-consuming. Students may find it challenging to track their course completion and academic progress.
 
 This project aims to develop a simple system to manage student records, organize courses, and monitor learning progress efficiently.
 
-Features 
-Student Management
+# Features 
+--Student Management
 
-Course Management
+--Course Management
 
-Course Enrollment
+--Course Enrollment
 
-Progress Tracking
+--Progress Tracking
 
-Performance Monitoring
+--Performance Monitoring
 
-Dashboard
+--Dashboard
 
-Technology Stack
+# Technology Stack
 
-Frontend
+# Frontend
 HTML, CSS, JavaScript
 
-Backend
+# Backend
 node.js
 
-Database
+# Database
 MySQL
 
-Deployment
+# Deployment
 vercel
 
-Project Objectives
+# Project Objectives
 
-To manage student details.
+--To manage student details.
 
-To maintain course information.
+--To maintain course information.
 
-To track student learning progress.
+--To track student learning progress.
 
-To monitor course completion status.
+--To monitor course completion status.
 
-To provide an easy-to-use system for students and teachers.
+--To provide an easy-to-use system for students and teachers.
 
-Author
+# Author
 RANJITH KUMAR II BCA B
